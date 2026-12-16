@@ -1,0 +1,22 @@
+# Secrets — NEVER commit a real key. .env was ignored before the first commit.
+.env
+.env.*
+!.env.example
+
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Runtime data (uploaded documents are stored here with random names)
+data/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

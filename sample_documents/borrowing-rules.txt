@@ -1,0 +1,16 @@
+Borrowing and Renewal Rules (sample document, synthetic data)
+
+Renewal
+A borrowed book can be renewed online one time only, for 7 extra days.
+Renewal is not allowed if another student has reserved the same book.
+يمكن تجديد استعارة الكتاب مرة واحدة فقط أونلاين لمدة ٧ أيام إضافية.
+
+Reservations
+A student can reserve a book that is currently borrowed by someone else.
+When the reserved book is returned, the library holds it for 3 days.
+The student receives a reservation id and must show it at the front desk.
+عند حجز كتاب يحصل الطالب على رقم حجز ويجب إظهاره في مكتب الاستقبال.
+
+Returning books
+Books are returned at the front desk on the ground floor.
+A book returned after 6:00 PM is recorded as returned the next working day.

@@ -1,0 +1,23 @@
+University Library Policies (sample document, synthetic data)
+
+Opening hours
+The university library is open Sunday to Thursday from 8:00 AM to 8:00 PM.
+On Saturday the library is open from 10:00 AM to 4:00 PM.
+The library is closed on Friday and on official holidays.
+ساعات العمل: المكتبة مفتوحة من الأحد إلى الخميس من ٨ صباحًا حتى ٨ مساءً،
+ويوم السبت من ١٠ صباحًا حتى ٤ عصرًا، ومغلقة يوم الجمعة.
+
+Borrowing limits
+An undergraduate student can borrow up to 3 books at the same time.
+A postgraduate student can borrow up to 5 books at the same time.
+The normal loan period is 14 days for undergraduate students.
+الطالب الجامعي يمكنه استعارة ٣ كتب في نفس الوقت لمدة ١٤ يومًا.
+
+Fines
+The late return fine is 5 EGP per book per day.
+If a book is lost, the student pays twice the price of the book.
+غرامة التأخير ٥ جنيهات عن كل كتاب عن كل يوم تأخير.
+
+Reading rooms
+The quiet reading room is on the second floor and seats 120 students.
+Group study rooms can be booked at the front desk for two hours at a time.
