@@ -9,7 +9,7 @@ description = "University library assistant: ask questions over library document
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-    "fastapi",
+    "fastapi[standard]",
     "uvicorn",
     "pydantic-settings",
     "structlog",
